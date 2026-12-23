@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; margin: 30px; }
+.judul h1, .judul h2, .judul h3 { margin: 8px 0; }
+.table { border-collapse: collapse; }
+.table th, .table td { padding: 6px 12px; }
+.table th { background: #eee; }
+.tombol { display: inline-block; padding: 6px 12px; background: #2d6cdf; color: #fff; text-decoration: none; border-radius: 4px; }
+.edit { color: #2d6cdf; }
+.hapus { color: #c0392b; }

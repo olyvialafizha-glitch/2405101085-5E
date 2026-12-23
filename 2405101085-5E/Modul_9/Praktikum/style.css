@@ -1,0 +1,85 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0 !important;
+    padding: 30px !important;
+    font-family: 'Segoe UI', Arial, sans-serif !important;
+    background: #0f172a !important;
+    color: #e2e8f0 !important;
+}
+
+/* HEADER */
+div:has(> h1) {
+    background: #1e293b !important;
+    border-left: 8px solid #38bdf8;
+    border-radius: 6px 20px 20px 6px;
+    padding: 30px !important;
+    text-align: center;
+}
+
+h1 {
+    color: #38bdf8 !important;
+}
+
+h2, div:has(> h1) h3 {
+    color: #e2e8f0 !important;
+}
+
+/* LINK */
+a {
+    color: #38bdf8 !important;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* TABEL */
+table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    background: #1e293b !important;
+    border: none !important;
+}
+
+th, td {
+    padding: 14px !important;
+    text-align: left;
+    border: 1px solid #334155 !important;
+}
+
+th {
+    background: #0b4a6f !important;
+    color: #ffffff !important;
+}
+
+tr, td {
+    background: #1e293b !important;
+    color: #e2e8f0 !important;
+}
+
+tr:hover td {
+    background: #334155 !important;
+}
+
+/* FORM INPUT DAN EDIT */
+input, select, textarea {
+    padding: 10px 12px;
+    font: inherit;
+    color: #e2e8f0;
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 8px;
+}
+
+input[type="submit"], button {
+    color: #0f172a;
+    background: #38bdf8;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+}

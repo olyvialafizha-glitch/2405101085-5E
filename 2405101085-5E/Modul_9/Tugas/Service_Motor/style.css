@@ -1,0 +1,208 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --aksen: #38bdf8;
+    --latar: #0f172a;
+    --kartu: #1e293b;
+    --garis: #334155;
+    --teks: #e2e8f0;
+}
+
+/* Warna tiap tema */
+body:has(.judul.klinik)       { --aksen: #34d399; }
+body:has(.judul.perpustakaan) { --aksen: #fbbf24; }
+body:has(.judul.service)      { --aksen: #fb923c; }
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: var(--latar);
+    color: var(--teks);
+    color-scheme: dark;
+    padding-bottom: 50px;
+}
+
+/* HEADER */
+.judul {
+    max-width: 1110px;
+    margin: 30px auto 0;
+    padding: 30px;
+    background: var(--kartu);
+    border-left: 8px solid var(--aksen);
+    border-radius: 6px 20px 20px 6px;
+}
+
+.judul h1 {
+    color: var(--aksen);
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.judul h2 {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 4px 0;
+}
+
+.judul p {
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1150px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.container h3 {
+    color: var(--aksen);
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+/* FORM */
+.form-input {
+    background: var(--kartu);
+    border: 1px solid var(--garis);
+    border-radius: 20px;
+    padding: 26px;
+    margin-bottom: 36px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group.full {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    font: inherit;
+    font-size: 14px;
+    color: var(--teks);
+    background: var(--latar);
+    border: 1px solid var(--garis);
+    border-radius: 12px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: 2px solid var(--aksen);
+    border-color: transparent;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-input button {
+    margin-top: 20px;
+    padding: 12px 32px;
+    font: inherit;
+    font-weight: 800;
+    color: var(--latar);
+    background: var(--aksen);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.form-input button:hover {
+    filter: brightness(1.15);
+}
+
+/* PESAN */
+.alert {
+    padding: 13px 16px;
+    margin-bottom: 18px;
+    border: 1px solid;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+.alert.sukses { background: #052e1a; color: #86efac; }
+.alert.gagal  { background: #3f1212; color: #fca5a5; }
+
+/* TABEL */
+.table-wrapper {
+    overflow-x: auto;
+    background: var(--kartu);
+    border: 1px solid var(--garis);
+    border-radius: 20px;
+}
+
+.table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    padding: 15px 14px;
+    text-align: left;
+    font-size: 13px;
+    border-bottom: 1px solid var(--garis);
+}
+
+.table th {
+    color: var(--aksen);
+    text-transform: uppercase;
+    font-size: 12px;
+    border-bottom: 2px solid var(--aksen);
+}
+
+.table tr:last-child td {
+    border-bottom: none;
+}
+
+.table tr:nth-child(even) {
+    background: #243247;
+}
+
+.table tr:hover td {
+    background: var(--garis);
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 600px) {
+    .judul {
+        margin: 12px 12px 0;
+        padding: 22px;
+    }
+
+    .judul h1 { font-size: 23px; }
+
+    .container { padding: 0 12px; }
+
+    .form-grid { grid-template-columns: 1fr; }
+
+    .form-input { padding: 18px; }
+}

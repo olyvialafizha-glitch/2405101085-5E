@@ -1,0 +1,76 @@
+
+/* Pengaturan halaman */
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background-color: #eeeeee;
+    color: #333333;
+}
+
+/* Bagian judul */
+.judul {
+    background-color: #555555;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.judul h1 {
+    margin-top: 10px;
+    font-size: 28px;
+}
+
+.judul h2 {
+    font-size: 21px;
+}
+
+.judul h3 {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+/* Judul data mahasiswa */
+body > h3 {
+    color: #444444;
+    margin-bottom: 15px;
+}
+
+/* Tabel */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border: 1px solid #cccccc;
+}
+
+/* Header tabel */
+.table th {
+    background-color: #666666;
+    color: white;
+    padding: 14px;
+    text-align: center;
+}
+
+/* Isi tabel */
+.table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #cccccc;
+}
+
+/* Warna baris */
+.table tr:nth-child(even) {
+    background-color: #e5e5e5;
+}
+
+.table tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+/* Efek hover */
+.table tr:hover {
+    background-color: #bdbdbd;
+    transition: 0.3s;
+}
